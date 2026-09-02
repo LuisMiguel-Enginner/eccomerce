@@ -1,0 +1,14 @@
+<div class="card">
+  <h2>Exercício 10 — Login simulado</h2>
+
+  <label>Usuário: <input type="text" [(ngModel)]="usuario" /></label>
+  <label>Senha: <input type="password" [(ngModel)]="senha" /></label>
+
+  <button [disabled]="!camposPreenchidos" (click)="entrar()">Entrar</button>
+
+  @if (mensagem) {
+    <p class="mensagem">{{ mensagem }}</p>
+  }
+
+  <a class="voltar" routerLink="/exercicios">← Voltar</a>
+</div>

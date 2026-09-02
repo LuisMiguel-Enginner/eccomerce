@@ -1,0 +1,12 @@
+<div class="card">
+  <h2>Exercício 9 — Controle de estoque</h2>
+
+  <label>Nome do produto: <input type="text" [(ngModel)]="nomeProduto" /></label>
+
+  <p>Produto: {{ nomeProduto }}</p>
+  <p>Estoque: {{ estoque }}</p>
+  <button (click)="diminuir()" [disabled]="estoque === 0">-</button>
+  <button (click)="aumentar()">+</button>
+
+  <a class="voltar" routerLink="/exercicios">← Voltar</a>
+</div>

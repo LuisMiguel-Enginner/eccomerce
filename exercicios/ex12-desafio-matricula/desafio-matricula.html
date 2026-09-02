@@ -1,0 +1,23 @@
+<div class="card">
+  <h2>Desafio final — Matrícula em curso</h2>
+
+  <label>
+    Nome do aluno:
+    <input type="text" [(ngModel)]="nomeAluno" placeholder="Digite o nome" />
+  </label>
+  <p>Nome digitado: {{ nomeAluno }}</p>
+
+  <p>
+    Disciplinas: {{ disciplinas }}
+    <button (click)="diminuir()" [disabled]="disciplinas === 1">-</button>
+    <button (click)="aumentar()">+</button>
+  </p>
+
+  <button [disabled]="!nomePreenchido" (click)="matricular()">Realizar Matrícula</button>
+
+  @if (mensagem) {
+    <p class="mensagem">{{ mensagem }}</p>
+  }
+
+  <a class="voltar" routerLink="/exercicios">← Voltar</a>
+</div>

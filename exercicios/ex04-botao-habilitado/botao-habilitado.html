@@ -1,0 +1,7 @@
+<div class="card">
+  <h2>Exercício 4 — Botão habilitado ou desabilitado</h2>
+  <p>Formulário válido: {{ formularioValido }}</p>
+  <button [disabled]="!formularioValido">Salvar</button>
+  <button (click)="alternarValidade()">Alternar validade do formulário</button>
+  <a class="voltar" routerLink="/exercicios">← Voltar</a>
+</div>

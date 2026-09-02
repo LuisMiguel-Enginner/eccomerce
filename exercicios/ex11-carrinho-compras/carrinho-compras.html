@@ -1,0 +1,20 @@
+<div class="card">
+  <h2>Exercício 11 — Carrinho de compras</h2>
+
+  <h3>{{ nomeProduto }}</h3>
+  <p>Preço: {{ preco | currency:'BRL' }}</p>
+  <p>
+    Quantidade: {{ quantidade }}
+    <button (click)="diminuir()" [disabled]="quantidade === 1">-</button>
+    <button (click)="aumentar()">+</button>
+  </p>
+  <p><strong>Total: {{ total | currency:'BRL' }}</strong></p>
+
+  <button (click)="adicionarAoCarrinho()">Adicionar ao carrinho</button>
+
+  @if (mensagem) {
+    <p class="mensagem">{{ mensagem }}</p>
+  }
+
+  <a class="voltar" routerLink="/exercicios">← Voltar</a>
+</div>

@@ -1,0 +1,11 @@
+<div class="lista">
+  <h1>Data Binding no Angular — Lista de Exercícios</h1>
+  <p>Selecione um exercício para ver a solução:</p>
+  <ul>
+    @for (ex of exercicios; track ex.rota) {
+      <li>
+        <a [routerLink]="ex.rota">{{ ex.numero }}. {{ ex.titulo }}</a>
+      </li>
+    }
+  </ul>
+</div>

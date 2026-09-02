@@ -1,0 +1,8 @@
+<div class="card">
+  <h2>Exercício 2 — Calculando com Interpolation</h2>
+  <p>Produto: {{ produto }}</p>
+  <p>Preço unitário: {{ preco | currency:'BRL' }}</p>
+  <p>Quantidade: {{ quantidade }}</p>
+  <p><strong>Total: {{ preco * quantidade | currency:'BRL' }}</strong></p>
+  <a class="voltar" routerLink="/exercicios">← Voltar</a>
+</div>
